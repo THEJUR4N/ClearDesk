@@ -1,0 +1,1 @@
+﻿class UninstallFixture { static int Main(string[] args){return args.Length==1?int.Parse(args[0]):9;} }

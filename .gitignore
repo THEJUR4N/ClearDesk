@@ -1,0 +1,9 @@
+/build/
+/qa-fixtures/
+*.user
+*.suo
+*.exe
+*.dll
+*.pdb
+*.log
+__pycache__/
